@@ -2,14 +2,20 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8">
-  <title>التطبيق الهندسي الذكي</title>
+  <title>Hybrid Design AI | أداة الرسم المعماري الهجين</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-  <header>
-    <h1><i class="fa-solid fa-gears"></i> التطبيق الهندسي الذكي</h1>
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-icon"><i class="fa-solid fa-compass-drafting"></i></span>
+      <div>
+        <h1>Hybrid Design AI</h1>
+        <p>أداة ذكاء اصطناعي ترسم العمارة بأسلوب المخططات الكلاسيكية والواقعية</p>
+      </div>
+    </div>
     <nav>
       <a href="index.html" class="active">الرئيسية</a>
       <a href="about.html">عن المشروع</a>
@@ -18,14 +24,125 @@
     </nav>
   </header>
 
-  <section class="hero">
-    <h2>🚀 أداة شاملة للطلاب والمهندسين</h2>
-    <p>حاسبات هندسية + تقارير + مساعد ذكي + Project Management</p>
-    <button class="cta" onclick="alert('🚀 قريباً سنطلق النسخة التجريبية!')">ابدأ الآن</button>
-  </section>
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <span class="eyebrow">أسلوب الرسم: مخططات + واقعية معمارية</span>
+        <h2>صمّم لوحات معمارية هجينة كما في الصور المرجعية.</h2>
+        <p>
+          أنشئ واجهات سكنية ومتاجر وبنايات كلاسيكية مع طبقات قياسات فنية،
+          إضاءة دافئة، وتفاصيل مواد دقيقة. الأداة تقترح عليك أفضل الزوايا
+          والتكوينات لتخرج لوحة جذابة وقابلة للعرض.
+        </p>
+        <div class="cta-group">
+          <button class="cta" onclick="alert('🚀 جاري تجهيز النسخة التجريبية!')">ابدأ التوليد</button>
+          <button class="ghost" onclick="alert('✅ ستصلك أمثلة جاهزة قريباً!')">شاهد أمثلة</button>
+        </div>
+        <div class="tags">
+          <span>واجهة كلاسيكية</span>
+          <span>مخططات هندسية</span>
+          <span>إضاءة غروب دافئة</span>
+          <span>خامـات حجرية</span>
+          <span>قياسات دقيقة</span>
+        </div>
+        <div class="prompt-chips">
+          <span>واجهة حجرية باريسية</span>
+          <span>خطوط قياس شفافة</span>
+          <span>نوافذ داخلية مضاءة</span>
+          <span>لون بيج محايد</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="blueprint-card">
+          <div class="blueprint-header">
+            <h3>لوحة الرسم الذكية</h3>
+            <span>v1.0</span>
+          </div>
+          <div class="blueprint-grid">
+            <div class="window-card">
+              <div class="window"></div>
+              <div class="window"></div>
+              <div class="window"></div>
+              <div class="window"></div>
+            </div>
+            <div class="notes">
+              <p>• منظور أمامي 3/4 مع خطوط قياس دقيقة.</p>
+              <p>• حافظ على توازن الكتلة والفراغات.</p>
+              <p>• ادمج تفاصيل داخلية مرئية عبر النوافذ.</p>
+            </div>
+          </div>
+          <div class="prompt-box">
+            <label for="prompt">صياغة التوجيه الذكي</label>
+            <textarea id="prompt" rows="3" placeholder="واجهة حجرية كلاسيكية، تفاصيل مخططات دقيقة، ألوان بيج دافئة، إضاءة ليلية..."></textarea>
+            <button class="cta small" onclick="alert('✨ تم إنشاء توجيه احترافي!')">تحسين التوجيه</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery">
+      <div class="section-title">
+        <h3>نماذج المخرجات الهجينة</h3>
+        <p>أمثلة تحاكي المزج بين الرسم الهندسي والتصوير الواقعي مع توزيع ملاحظات احترافية.</p>
+      </div>
+      <div class="gallery-grid">
+        <article class="render-card classic">
+          <div class="render-header">
+            <span>واجهة سكنية</span>
+            <span>مقياس 1:100</span>
+          </div>
+          <div class="render-body">
+            <div class="render-building"></div>
+            <div class="render-lines"></div>
+          </div>
+          <p>توازن الكتلة والفراغات مع إضاءة ليلية دافئة داخل النوافذ.</p>
+        </article>
+        <article class="render-card townhouse">
+          <div class="render-header">
+            <span>تاون هاوس</span>
+            <span>منظور أمامي</span>
+          </div>
+          <div class="render-body">
+            <div class="render-building"></div>
+            <div class="render-lines"></div>
+          </div>
+          <p>خطوط قياس دقيقة تُظهر ارتفاع الطوابق وتفاصيل الحليات.</p>
+        </article>
+        <article class="render-card boutique">
+          <div class="render-header">
+            <span>متجر أنيق</span>
+            <span>Layered Draft</span>
+          </div>
+          <div class="render-body">
+            <div class="render-building"></div>
+            <div class="render-lines"></div>
+          </div>
+          <p>دمج الواجهة التجارية مع شفافية مخططات لعرض العمق الداخلي.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="features">
+      <h3>اقتراحات احترافية وإبداعية</h3>
+      <div class="feature-grid">
+        <article>
+          <h4>لغة الرسم</h4>
+          <p>امزج بين خطوط الحبر الرمادية والتظليل الناعم ليظهر الرسم كصفحة مخططات أصلية.</p>
+        </article>
+        <article>
+          <h4>تكوين المشهد</h4>
+          <p>اعتمد منظورًا عموديًا مع قص خارجي للأشجار لإبراز الواجهة وعمق المسقط.</p>
+        </article>
+        <article>
+          <h4>الإضاءة والجو</h4>
+          <p>استخدم إضاءة ذهبية داخلية مع ضباب خفيف لإعطاء طابع راقٍ وحميم.</p>
+        </article>
+      </div>
+    </section>
+  </main>
 
   <footer>
-    <p>© 2025 - مشروعك الهندسي | <i class="fa-brands fa-github"></i> GitHub</p>
+    <p>© 2025 - Hybrid Design AI | <i class="fa-brands fa-github"></i> GitHub</p>
   </footer>
 </body>
 </html>
