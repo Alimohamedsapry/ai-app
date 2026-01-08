@@ -67,6 +67,20 @@ nav a:hover, nav a.active {
   padding: 70px 8% 50px;
   background: linear-gradient(120deg, #f9f5ee, #f2ede5);
   animation: fadeIn 1.2s;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(0,0,0,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,0,0,0.04) 1px, transparent 1px);
+  background-size: 60px 60px;
+  opacity: 0.35;
+  pointer-events: none;
 }
 
 .hero-text h2 {
@@ -145,6 +159,22 @@ nav a:hover, nav a.active {
   color: #6b6358;
 }
 
+.prompt-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.prompt-chips span {
+  background: rgba(255,255,255,0.7);
+  border: 1px dashed rgba(0,0,0,0.15);
+  padding: 6px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+  color: #5c554b;
+}
+
 .hero-visual {
   display: flex;
   justify-content: center;
@@ -157,6 +187,8 @@ nav a:hover, nav a.active {
   box-shadow: 0 18px 40px rgba(0,0,0,0.1);
   width: min(420px, 100%);
   border: 1px solid rgba(0,0,0,0.06);
+  position: relative;
+  z-index: 1;
 }
 
 .blueprint-header {
@@ -222,6 +254,92 @@ nav a:hover, nav a.active {
   border: 1px solid rgba(0,0,0,0.15);
   padding: 10px;
   font-family: inherit;
+}
+
+.gallery {
+  padding: 40px 8% 60px;
+}
+
+.section-title {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 24px;
+}
+
+.section-title p {
+  margin: 0;
+  color: #6a6258;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+}
+
+.render-card {
+  background: #fff;
+  border-radius: 18px;
+  padding: 18px;
+  border: 1px solid rgba(0,0,0,0.08);
+  box-shadow: 0 16px 32px rgba(0,0,0,0.08);
+  display: grid;
+  gap: 12px;
+}
+
+.render-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #7b7268;
+}
+
+.render-body {
+  position: relative;
+  height: 180px;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #f6f2ea, #ece6db);
+  overflow: hidden;
+}
+
+.render-building {
+  position: absolute;
+  inset: 20px 30px 24px;
+  border-radius: 16px;
+  background: linear-gradient(180deg, rgba(243, 234, 223, 0.9), rgba(205, 186, 166, 0.95));
+  box-shadow: 0 12px 20px rgba(0,0,0,0.12);
+}
+
+.render-card.classic .render-building {
+  clip-path: polygon(8% 0, 92% 0, 100% 16%, 100% 100%, 0 100%, 0 16%);
+}
+
+.render-card.townhouse .render-building {
+  border-radius: 10px;
+}
+
+.render-card.boutique .render-building {
+  inset: 30px 40px 20px;
+  border-radius: 20px;
+}
+
+.render-lines {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(0,0,0,0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,0,0,0.08) 1px, transparent 1px);
+  background-size: 40px 40px;
+  mix-blend-mode: multiply;
+  opacity: 0.35;
+}
+
+.render-card p {
+  margin: 0;
+  color: #5f574c;
+  line-height: 1.7;
+  font-size: 14px;
 }
 
 .features {
